@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="grid">
+        <div class="item">
+            <div class="item-content">one</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Two</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Three</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Four</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Five</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Six</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Seven</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Eigth</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Nine</div>
+        </div>
+        <div class="item">
+            <div class="item-content">Ten</div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/web-animations/2.3.2/web-animations.min.js" integrity="sha512-oAY57i8MXmaOP7pAylNLnULAM4QLV3uGnvnXVY4zF229/zFzTvG2/5YIgH8iN8oZR2hnbkiDPd4JCJGaH4oG6g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js" integrity="sha512-UXumZrZNiOwnTcZSHLOfcTs0aos2MzBWHXOHOuB0J/R44QB0dwY5JgfbvljXcklVf65Gc4El6RjZ+lnwd2az2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/muuri@0.9.5/dist/muuri.min.js"></script>
+    <script>
+        //const grid = new Muuri('.grid');
+        const grid = new Muuri('.grid', {dragEnabled : true});
+    </script>
+</body>
+</html>
